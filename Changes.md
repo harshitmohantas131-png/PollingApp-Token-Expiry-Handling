@@ -29,3 +29,4 @@ Please document all the fixes you implemented below. For each fix, describe:
 - **Discovery**: Code audit of `client/src/pages/Dashboard.jsx`.
 - **Solution**: Stop the polling interval using `clearInterval` as soon as the session ends or user logs out, and redirect the user back to the login screen.
 
+// Created by Harshit Mohanta
